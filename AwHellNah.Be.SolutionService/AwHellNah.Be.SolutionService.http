@@ -1,0 +1,6 @@
+@AwHellNah.Be.SolutionService_HostAddress = http://localhost:5163
+
+GET {{AwHellNah.Be.SolutionService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
